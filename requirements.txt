@@ -1,0 +1,13 @@
+python-nmap
+defusedxml
+jinja2
+reportlab
+xhtml2pdf
+python-docx
+colorama
+rich
+pyfiglet
+pandas
+openpyxl
+requests
+pytest

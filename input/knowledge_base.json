@@ -1,0 +1,37 @@
+{
+  "SQL Injection": {
+    "description": "SQL injection is a web security vulnerability that allows an attacker to interfere with the queries that an application makes to its database. It generally allows an attacker to view data that they are not normally able to retrieve.",
+    "impact": "An attacker can view, modify, or delete data in the database. In some cases, an attacker can escalate an SQL injection attack to compromise the underlying server or other back-end infrastructure.",
+    "remediation": "Use parameterized queries (prepared statements) instead of string concatenation within the query. Implement input validation and sanitation.",
+    "owasp_category": "A03:2021-Injection",
+    "cwe": "CWE-89"
+  },
+  "Cross-Site Scripting (XSS)": {
+    "description": "Cross-Site Scripting (XSS) attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user.",
+    "impact": "Attackers can execute scripts in the victim's browser, hijack user sessions, deface web sites, or redirect the user to malicious sites.",
+    "remediation": "Context-aware output encoding. Validate input on arrival. Use Content Security Policy (CSP).",
+    "owasp_category": "A03:2021-Injection",
+    "cwe": "CWE-79"
+  },
+  "Weak SSL/TLS Cipher Suites": {
+    "description": "The server is configured to support weak cipher suites which may be vulnerable to different cryptographic attacks.",
+    "impact": "An attacker might be able to decrypt the SSL traffic between the client and the server.",
+    "remediation": "Reconfigure the server to disable support for weak ciphers. Ensure only strong ciphers (e.g., AES-GCM) are enabled.",
+    "owasp_category": "A02:2021-Cryptographic Failures",
+    "cwe": "CWE-327"
+  },
+  "Missing HTTP Security Headers": {
+    "description": "The web application is missing important security headers like X-Frame-Options, X-XSS-Protection, and Content-Security-Policy.",
+    "impact": "Lack of security headers makes the application more susceptible to attacks such as Clickjacking and XSS.",
+    "remediation": "Configure the web server to send strict security headers in all responses.",
+    "owasp_category": "A05:2021-Security Misconfiguration",
+    "cwe": "CWE-693"
+  },
+  "Open Port Detected": {
+    "description": "An open port was detected on the target system.",
+    "impact": "Open ports increase the attack surface and may expose vulnerable services.",
+    "remediation": "Close unnecessary ports and filter traffic using a firewall.",
+    "owasp_category": "A05:2021-Security Misconfiguration",
+    "cwe": "CWE-284"
+  }
+}

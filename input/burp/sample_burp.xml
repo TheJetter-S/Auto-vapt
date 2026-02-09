@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<issues>
+  <issue>
+    <serialNumber>1001</serialNumber>
+    <type>100</type>
+    <name>SQL Injection</name>
+    <host>www.example-target.com</host>
+    <path>/products.php</path>
+    <location>http://www.example-target.com/products.php</location>
+    <severity>High</severity>
+    <confidence>Certain</confidence>
+    <issueBackground>SQL injection vulnerabilities arise when user-supplied data is unsafe...</issueBackground>
+    <remediationBackground>The most effective way to prevent SQL injection is...</remediationBackground>
+    <issueDetail>The parameter 'id' appears to be vulnerable to SQL injection.</issueDetail>
+  </issue>
+  <issue>
+    <serialNumber>1002</serialNumber>
+    <type>200</type>
+    <name>Cross-Site Scripting (Reflected)</name>
+    <host>www.example-target.com</host>
+    <path>/search</path>
+    <location>http://www.example-target.com/search</location>
+    <severity>Medium</severity>
+    <confidence>Firm</confidence>
+    <issueDetail>The application echoes the user input without encoding.</issueDetail>
+  </issue>
+</issues>

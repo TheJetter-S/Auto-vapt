@@ -1,0 +1,67 @@
+{
+    "@version": "2.12.0",
+    "@generated": "Mon, 23 Jan 2026 10:05:00",
+    "site": [
+        {
+            "@name": "http://www.example-target.com",
+            "@host": "www.example-target.com",
+            "@port": "80",
+            "@ssl": "false",
+            "name": "http://www.example-target.com",
+            "alerts": [
+                {
+                    "pluginid": "10020",
+                    "alertRef": "10020",
+                    "alert": "X-Frame-Options Header Not Set",
+                    "name": "Missing HTTP Security Headers", 
+                    "riskcode": "1",
+                    "confidence": "2",
+                    "riskdesc": "Medium (Medium)",
+                    "desc": "X-Frame-Options header is not included in the HTTP response to protect against 'ClickJacking' attacks.",
+                    "instances": [
+                        {
+                            "uri": "http://www.example-target.com/",
+                            "method": "GET",
+                            "param": "",
+                            "attack": "",
+                            "evidence": ""
+                        }
+                    ],
+                    "count": "1",
+                    "solution": "Most modern Web browsers support the X-Frame-Options HTTP header...",
+                    "otherinfo": "",
+                    "reference": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options",
+                    "cweid": "16",
+                    "wascid": "15",
+                    "sourceid": ""
+                },
+                {
+                    "pluginid": "40012",
+                    "alertRef": "40012",
+                    "alert": "Cross Site Scripting (Reflected)",
+                    "name": "Cross-Site Scripting (XSS)",
+                    "riskcode": "3",
+                    "confidence": "2",
+                    "riskdesc": "High (Medium)",
+                    "desc": "Cross-site Scripting (XSS) is an attack technique that involves echoing attacker-supplied code into a user's browser instance.",
+                    "instances": [
+                        {
+                            "uri": "http://www.example-target.com/search?q=<script>alert(1)</script>",
+                            "method": "GET",
+                            "param": "q",
+                            "attack": "<script>alert(1)</script>",
+                            "evidence": "<script>alert(1)</script>"
+                        }
+                    ],
+                    "count": "1",
+                    "solution": "Phase: Architecture and Design\nUse a vetted library or framework that does not allow this weakness to occur or provides constructs that make this weakness easier to avoid.",
+                    "otherinfo": "",
+                    "reference": "http://projects.webappsec.org/Cross-Site-Scripting",
+                    "cweid": "79",
+                    "wascid": "8",
+                    "sourceid": ""
+                }
+            ]
+        }
+    ]
+}
